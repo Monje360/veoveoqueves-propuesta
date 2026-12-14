@@ -208,8 +208,7 @@ button,input{font:inherit;color:inherit}
 .ft-b{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0 28px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:#8E9DA8}
 .cur{position:fixed;left:0;top:0;z-index:90;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--slate);display:flex;align-items:center;justify-content:center;transition:width .5s var(--ease),height .5s var(--ease),margin .5s var(--ease),background .4s,opacity .3s;mix-blend-mode:normal}
 .cur span{font-size:14px;font-weight:500;color:#fff;opacity:0;transition:opacity .3s}
-.cur{display:none!important}
-.cur.big,.cur.hov{opacity:1}
+
 .cur.big{width:92px;height:92px;margin:-46px 0 0 -46px;background:rgba(52,67,79,.92)}
 .cur.big span{opacity:1}
 .cur.hov{width:40px;height:40px;margin:-20px 0 0 -20px;background:rgba(52,67,79,.12)}
@@ -233,7 +232,7 @@ button,input{font:inherit;color:inherit}
 .snw-n b{display:block;font-size:clamp(52px,6vw,100px);font-weight:300;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
 .snw-n span{display:block;font-size:clamp(13px,1.1vw,17px);font-weight:500;line-height:1.25}
 @media(max-width:860px){.xmb-in{grid-template-columns:1fr}.snw-gl{justify-self:center;max-width:440px}}
-.sw-o{display:inline-block;overflow:hidden;vertical-align:top;padding:.1em 0 .22em;margin:-.1em 0 -.22em}
+.sw-o{display:inline-block;overflow:hidden;vertical-align:top;padding:.1em .14em .22em .06em;margin:-.1em -.14em -.22em -.06em}
 .sw-i{display:inline-block}
 @media(max-width:1100px){
 .nav{display:none}.burger{display:block}
@@ -300,7 +299,7 @@ button,input{font:inherit;color:inherit}
 .adv{background:var(--paper)}
 .adv .g12{row-gap:40px}
 .adv-l{grid-column:1/7;align-self:start;position:sticky;top:120px}
-.adv-t{font-size:clamp(56px,8.6vw,156px);font-weight:400;letter-spacing:-.055em;line-height:.92;color:var(--slate);margin-top:22px}
+.adv-t{font-size:clamp(52px,7.6vw,140px);font-weight:400;letter-spacing:-.055em;line-height:.92;color:var(--slate);margin-top:22px}
 .adv-r{grid-column:8/13;display:grid;gap:22px;align-content:start;padding-top:clamp(0px,5vw,80px)}
 .adv-q{font-size:clamp(24px,2.1vw,34px);line-height:1.2;letter-spacing:-.03em;color:var(--slate);border-top:1px solid rgba(52,67,79,.2);padding-top:22px;margin-top:8px}
 .adv-r .btn{justify-self:start;margin-top:6px}
