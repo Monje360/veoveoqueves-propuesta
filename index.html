@@ -320,7 +320,8 @@ footer{border-top:1px solid var(--line2);padding:30px 0;font-size:13px;color:var
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 
 /* banner navidad */
-.snwb{padding:clamp(20px,2.4vw,32px) 0 0;border-top:0}
+.snwb{padding:clamp(8px,1vw,16px) 0 0;border-top:0}
+.snwb+#muestra{border-top:0;padding-top:clamp(56px,7vw,88px)}
 .snwb-in{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;border:1.5px solid rgba(199,255,46,.35);background:#0B170C;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;padding:clamp(28px,4vw,56px);min-height:clamp(380px,32vw,480px)}
 .snwb-in canvas{position:absolute;inset:0;pointer-events:none;z-index:0}
 .snwb-tx,.snwb .snw-gl{position:relative;z-index:1}
@@ -389,21 +390,6 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     <nav><a href="#visto">Lo que hemos visto</a><a href="#busquedas">Búsquedas</a><a href="#redes">Redes</a><a href="#muestra">Así se vería</a><a href="#incluye">Qué haríamos</a><a href="#plan">90 días</a><a class="go" href="#planes">Tarifas</a></nav>
   </div>
 </header>
-
-<section class="snwb" aria-label="Navidad">
-  <div class="wrap">
-    <div class="snwb-in" data-snow data-img="img/xmas-paseo.webp" data-fx=".5">
-      <canvas aria-hidden="true"></canvas>
-      <div class="snwb-tx">
-        <span class="label">Campaña de Navidad y Reyes</span>
-        <h2>Si contratáis ahora, <em>estáis a tiempo para Navidad y&nbsp;Reyes</em></h2>
-        <p class="intro">Las publicaciones de Navidad de esta propuesta pueden estar en vuestro Instagram esta misma semana, y la campaña de Reyes, lista antes del 6 de enero. <b>Con la web de muestra como punto de partida.</b></p>
-        <div class="btns" style="justify-content:flex-start;margin-top:28px"><a class="wa" href="#muestra">Ver las publicaciones →</a><a class="wa wa-o" href="https://veoveoqueves-web.vercel.app" target="_blank" rel="noopener">Ver la web de muestra</a></div>
-      </div>
-      <div class="snw-gl" aria-hidden="true"><svg viewBox="0 0 400 160"><circle cx="80" cy="80" r="63"/><circle cx="320" cy="80" r="63"/><path d="M143 73c17-15 39-22 57-22s40 7 57 22"/></svg><div class="snw-n l"><b data-days>10</b><span data-days-t>días para<br>Nochebuena</span></div><div class="snw-n r"><b data-days-r>23</b><span data-days-rt>días para<br>Reyes</span></div></div>
-    </div>
-  </div>
-</section>
 
 <section class="hero">
   <div class="wrap">
@@ -560,6 +546,22 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
           <li>Lo que dicen vuestros clientes<span>Las reseñas, en vuestras redes y vuestra web.</span></li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- campaña navidad -->
+<section class="snwb" aria-label="Navidad">
+  <div class="wrap">
+    <div class="snwb-in" data-snow data-img="img/xmas-paseo.webp" data-fx=".5">
+      <canvas aria-hidden="true"></canvas>
+      <div class="snwb-tx">
+        <span class="label">Campaña de Navidad y Reyes</span>
+        <h2>Si contratáis ahora, <em>estáis a tiempo para Navidad y&nbsp;Reyes</em></h2>
+        <p class="intro">Las publicaciones de Navidad de esta propuesta pueden estar en vuestro Instagram esta misma semana, y la campaña de Reyes, lista antes del 6 de enero. <b>Con la web de muestra como punto de partida.</b></p>
+        <div class="btns" style="justify-content:flex-start;margin-top:28px"><a class="wa" href="#muestra">Ver las publicaciones →</a><a class="wa wa-o" href="https://veoveoqueves-web.vercel.app" target="_blank" rel="noopener">Ver la web de muestra</a></div>
+      </div>
+      <div class="snw-gl" aria-hidden="true"><svg viewBox="0 0 400 160"><circle cx="80" cy="80" r="63"/><circle cx="320" cy="80" r="63"/><path d="M143 73c17-15 39-22 57-22s40 7 57 22"/></svg><div class="snw-n l"><b data-days>10</b><span data-days-t>días para<br>Nochebuena</span></div><div class="snw-n r"><b data-days-r>23</b><span data-days-rt>días para<br>Reyes</span></div></div>
     </div>
   </div>
 </section>
@@ -872,7 +874,8 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     function step(){lens();for(var i=0;i<F.length;i++){var f=F[i];f.y+=f.vy;f.ph+=f.fs;f.rot+=f.vr;if(f.y>H+14){F[i]=mk(-14)}}draw();if(run)raf=requestAnimationFrame(step)}
     size();draw();
     addEventListener('resize',function(){size();draw()});
-    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){lens();draw()});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){size();lens();draw()});
+    if(window.ResizeObserver)new ResizeObserver(function(){size();lens();draw()}).observe(root);
     if(RM)return;
     new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!run){run=true;step()}else if(!e.isIntersecting){run=false;cancelAnimationFrame(raf)}})}).observe(root);
   });
