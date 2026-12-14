@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veo Veo Que Ves · Ópticos y audiólogos en el Puerto de Sagunto</title>
+<meta name="description" content="Óptica y audiología en el Puerto de Sagunto. Gafas de sol, graduadas, lentillas y audición. 4,9 en Google con más de 200 reseñas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+--ink:#1F2A33;--slate:#34434F;--slate2:#5E6E7B;--mist:#CBD5DC;--paper:#F0F0F0;--white:#fff;
+--m:clamp(20px,4vw,64px);--gut:clamp(12px,1.6vw,24px);
+--ease:cubic-bezier(.16,1,.3,1);--r:clamp(12px,1.2vw,18px);
+--f:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--f);font-weight:400;color:var(--ink);background:var(--white);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+::selection{background:var(--slate);color:#fff}
+.wrap{padding-inline:var(--m)}
+.g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut)}
+.eyebrow{display:flex;gap:14px;align-items:baseline;font-size:15px;font-weight:500;letter-spacing:.01em;color:var(--slate2)}
+.eyebrow i{font-style:normal;color:var(--slate)}
+.h2{font-size:clamp(40px,5.4vw,92px);font-weight:400;letter-spacing:-.045em;line-height:.98;color:var(--slate)}
+.lead{font-size:clamp(18px,1.35vw,21px);line-height:1.5;color:var(--slate2)}
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 26px;border-radius:99px;font-size:16px;font-weight:500;white-space:nowrap;overflow:hidden;isolation:isolate;cursor:pointer;border:0;transition:color .5s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;transform:translateY(101%);transition:transform .6s var(--ease)}
+.btn:hover::before{transform:none}
+.btn .ar{width:18px;height:18px;transition:transform .6s var(--ease)}
+.btn:hover .ar{transform:translateX(4px)}
+.btn-ink{background:var(--slate);color:#fff}.btn-ink::before{background:var(--ink)}
+.btn-line{background:transparent;color:var(--slate);box-shadow:inset 0 0 0 1px rgba(52,67,79,.3)}.btn-line::before{background:var(--slate)}.btn-line:hover{color:#fff}
+.btn-white{background:#fff;color:var(--slate)}.btn-white::before{background:var(--mist)}
+.btn-glass{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.45);backdrop-filter:blur(10px)}.btn-glass::before{background:#fff}.btn-glass:hover{color:var(--slate)}
+.ld{position:fixed;inset:0;z-index:100;background:var(--slate);color:#fff;display:flex;align-items:flex-end;justify-content:space-between;padding:var(--m);pointer-events:none}
+.ld-logo{font-size:clamp(28px,4vw,56px);letter-spacing:-.04em;font-weight:400;overflow:hidden;display:block;padding-bottom:.2em;margin-bottom:-.2em}
+.ld-logo span{display:inline-block}
+.ld-n{font-size:clamp(28px,4vw,56px);font-weight:300;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.no-js .ld{display:none}
+.hd{position:fixed;inset:0 0 auto;z-index:50;transition:transform .7s var(--ease),background .5s,box-shadow .5s}
+.hd-in{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.hd.sc{background:rgba(255,255,255,.86);backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 1px 0 rgba(52,67,79,.08)}
+.hd.hide{transform:translateY(-100%)}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:500;letter-spacing:-.035em;color:var(--slate)}
+.logo svg{width:34px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7}
+.nav{display:flex;gap:4px}
+.nav a{position:relative;padding:10px 14px;font-size:16px;color:var(--slate)}
+.nav a::after{content:"";position:absolute;left:14px;right:14px;bottom:6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .6s var(--ease)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.hd-r{display:flex;align-items:center;gap:10px}
+.hd .btn{height:46px;padding:0 20px;font-size:15px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:0;background:var(--paper);cursor:pointer;position:relative}
+.burger i{position:absolute;left:14px;right:14px;height:1.5px;background:var(--slate);transition:transform .5s var(--ease)}
+.burger i:first-child{top:19px}.burger i:last-child{top:26px}
+.menu-open .burger i:first-child{transform:translateY(3.5px) rotate(45deg)}
+.menu-open .burger i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.mm{position:fixed;inset:0;z-index:45;background:var(--white);padding:110px var(--m) var(--m);display:flex;flex-direction:column;justify-content:space-between;clip-path:inset(0 0 100% 0);transition:clip-path .8s var(--ease)}
+.menu-open .mm{clip-path:inset(0)}
+.mm nav a{display:block;font-size:44px;letter-spacing:-.045em;line-height:1.15;color:var(--slate);overflow:hidden}
+.mm nav a span{display:block;transform:translateY(105%);transition:transform .8s var(--ease)}
+.menu-open .mm nav a span{transform:none}
+.mm nav a:nth-child(2) span{transition-delay:.05s}.mm nav a:nth-child(3) span{transition-delay:.1s}.mm nav a:nth-child(4) span{transition-delay:.15s}.mm nav a:nth-child(5) span{transition-delay:.2s}
+.mm p{color:var(--slate2)}
+.hero{padding-top:118px}
+.hero-top{align-items:end;padding-bottom:clamp(28px,3.4vw,52px)}
+.hero-t{grid-column:1/9;font-size:clamp(62px,11.4vw,206px);font-weight:400;letter-spacing:-.06em;line-height:.88;color:var(--slate)}
+.hero-t .ln{display:block;overflow:hidden;padding:.12em 0 .26em;margin:-.12em 0 -.26em}
+.hero-t .ln>span{display:block}
+.hero-side{grid-column:9/13;padding-bottom:.6vw}
+.hero-side p{font-size:clamp(17px,1.3vw,20px);color:var(--slate2);max-width:30ch;margin-bottom:26px}
+.hero-side .row{display:flex;gap:10px;flex-wrap:wrap}
+.hero-card{position:relative;height:min(86vh,920px);min-height:440px;clip-path:inset(0 var(--m) 0 var(--m) round var(--r));overflow:hidden;will-change:clip-path}
+.hero-card img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:62% 40%}
+.hero-meta{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;padding:clamp(20px,2.4vw,36px) calc(var(--m) + clamp(20px,2.4vw,36px));color:#fff;font-size:15px;font-weight:500;text-shadow:0 1px 14px rgba(20,28,34,.35)}
+.scrollcue{display:flex;align-items:center;gap:12px}
+.scrollcue b{position:relative;width:1px;height:44px;background:rgba(255,255,255,.4);overflow:hidden;font-weight:400}
+.scrollcue b::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:#fff;animation:cue 2s var(--ease) infinite}
+@keyframes cue{to{top:100%}}
+.mq{padding:clamp(34px,4vw,60px) 0;overflow:hidden;border-bottom:1px solid rgba(52,67,79,.12)}
+.mq-t{display:flex;width:max-content;will-change:transform}
+.mq-t span{display:flex;align-items:center;gap:clamp(22px,2.6vw,44px);padding-right:clamp(22px,2.6vw,44px);font-size:clamp(34px,4.6vw,76px);letter-spacing:-.045em;color:var(--slate);white-space:nowrap}
+.mq-t svg{width:clamp(44px,4.4vw,72px);height:auto;fill:none;stroke:var(--slate2);stroke-width:1.4}
+.sec{padding-block:clamp(90px,11vw,180px)}
+.man .eyebrow{grid-column:1/4}
+.man-t{grid-column:4/13;font-size:clamp(28px,3.4vw,58px);font-weight:400;letter-spacing:-.035em;line-height:1.12;color:var(--slate)}
+.man-t .w{opacity:.16}
+.stats{grid-column:4/13;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gut);margin-top:clamp(56px,6vw,96px)}
+.stat{border-top:1px solid rgba(52,67,79,.18);padding-top:20px}
+.stat b{display:block;font-size:clamp(36px,3.4vw,58px);font-weight:400;letter-spacing:-.045em;color:var(--slate);line-height:1}
+.stat span{display:block;margin-top:10px;color:var(--slate2);font-size:16px}
+.camp{row-gap:clamp(40px,5vw,80px)}
+.cfig{position:relative}
+.cfig a{display:block}
+.cfig .ph{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:4/5}
+.cfig .ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.cfig figcaption{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;font-size:16px;color:var(--slate2)}
+.cfig figcaption b{font-weight:500;color:var(--slate);font-size:clamp(20px,1.6vw,26px);letter-spacing:-.025em}
+.c1{grid-column:1/8;grid-row:1/3}
+.c2{grid-column:9/13;align-self:end}
+.ctext{grid-column:9/13;grid-row:1;align-self:start}
+.ctext .h2{font-size:clamp(36px,3.8vw,64px)}
+.ctext p{margin:22px 0 30px;max-width:34ch}
+.sel{background:var(--white);overflow:hidden}
+.sel-in{height:100vh;display:flex;flex-direction:column;justify-content:center;padding-block:96px 40px;gap:clamp(28px,3vw,44px)}
+.sel-hd{align-items:end}
+.sel-hd .h2{grid-column:1/8}
+.sel-hd .side{grid-column:8/13;display:flex;flex-direction:column;align-items:flex-end;gap:22px;text-align:right}
+.sel-hd .side p{color:var(--slate2);max-width:36ch}
+.tabs{position:relative;display:inline-flex;padding:5px;border-radius:99px;background:var(--paper)}
+.tabs button{position:relative;z-index:1;border:0;background:none;height:42px;padding:0 18px;border-radius:99px;font-size:15px;font-weight:500;color:var(--slate2);cursor:pointer;transition:color .4s}
+.tabs button.on{color:#fff}
+.tabs .pill{position:absolute;top:5px;bottom:5px;left:5px;border-radius:99px;background:var(--slate);transition:transform .6s var(--ease),width .6s var(--ease)}
+.track{display:flex;gap:var(--gut);padding-inline:var(--m);will-change:transform}
+.card{flex:0 0 clamp(270px,24vw,380px);cursor:pointer}
+.card .ph{position:relative;aspect-ratio:1;background:var(--paper);border-radius:var(--r);overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.card:hover .ph img{transform:scale(1.07) rotate(-2deg)}
+.card .tag{position:absolute;left:14px;top:14px;font-size:13px;font-weight:500;color:var(--slate2);background:#fff;border-radius:99px;padding:5px 11px}
+.card .try{position:absolute;left:14px;right:14px;bottom:14px;height:48px;border-radius:99px;background:var(--slate);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:500;transform:translateY(calc(100% + 16px));transition:transform .6s var(--ease)}
+.card:hover .try{transform:none}
+.card .inf{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px}
+.card .inf b{font-weight:500;font-size:19px;letter-spacing:-.02em;color:var(--slate)}
+.card .inf span{color:var(--slate);font-size:17px}
+.card .c{display:flex;justify-content:space-between;align-items:center;margin-top:4px;color:var(--slate2);font-size:15px}
+.sw{display:flex;gap:5px}
+.sw i{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.sel-ft{display:flex;align-items:center;gap:24px;justify-content:space-between}
+.prog{flex:1;height:1px;background:rgba(52,67,79,.16);position:relative;overflow:hidden}
+.prog i{position:absolute;inset:0;background:var(--slate);transform-origin:left;transform:scaleX(0)}
+.note{font-size:14px;color:var(--slate2);max-width:60ch}
+.srv-hd{align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.srv-hd .eyebrow{grid-column:1/4;align-self:start}
+.srv-hd .h2{grid-column:4/11}
+.stack{padding-bottom:6vh}
+.scard{position:sticky;top:calc(104px + var(--i)*18px);height:min(76vh,720px);min-height:520px;margin-bottom:5vh;border-radius:calc(var(--r) + 6px);overflow:hidden;transform-origin:50% 0;will-change:transform}
+.scard .g12{height:100%;padding:clamp(16px,1.6vw,24px)}
+.scard .ph{grid-column:1/7;position:relative;border-radius:var(--r);overflow:hidden}
+.scard .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scard .tx{grid-column:8/12;display:flex;flex-direction:column;justify-content:space-between;padding-block:clamp(10px,2vw,32px)}
+.scard .num{font-size:15px;font-weight:500;color:var(--slate2)}
+.scard h3{font-size:clamp(44px,5vw,88px);font-weight:400;letter-spacing:-.05em;line-height:.95;color:var(--slate);margin:14px 0 22px}
+.scard p{font-size:clamp(17px,1.3vw,20px);color:var(--slate2);max-width:34ch;margin-bottom:30px}
+.s1{background:var(--paper)}
+.s2{background:var(--mist)}
+.s2 .num,.s2 p{color:var(--slate)}
+.s3{background:var(--slate) url(https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_105710_8160cc46-6fad-4381-96a3-63ee16deb7ad.png&w=2000&output=webp&q=82) center/cover;color:#fff}
+.s3::before{content:"";position:absolute;inset:0;background:rgba(31,42,51,.3)}
+.s3 .g12{position:relative}
+.s3 h3,.s3 .num,.s3 p{color:#fff}
+.s3 .ph{background:rgba(255,255,255,.1);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center}
+.wave{display:flex;align-items:center;gap:clamp(5px,.6vw,9px);height:46%}
+.wave i{width:clamp(4px,.42vw,7px);height:100%;background:#fff;border-radius:9px;transform-origin:center;animation:wv 1.6s ease-in-out infinite;animation-delay:calc(var(--k)*-.11s)}
+@keyframes wv{0%,100%{transform:scaleY(.12)}50%{transform:scaleY(var(--h))}}
+.xm{background:var(--slate);color:#fff;overflow:hidden}
+.xm .g12{align-items:center;row-gap:48px}
+.xm .ph{grid-column:1/7;position:relative;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden}
+.xm .ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.xm .tx{grid-column:8/13}
+.xm .eyebrow,.xm .eyebrow i{color:var(--mist)}
+.xm .h2{color:#fff;margin:22px 0 26px}
+.xm p{font-size:clamp(17px,1.3vw,20px);color:var(--mist);max-width:36ch;margin-bottom:34px}
+.shop .g12{row-gap:48px}
+.shop .tx{grid-column:1/6;display:flex;flex-direction:column}
+.shop .h2{margin:22px 0 24px}
+.rows{margin:36px 0 40px;border-top:1px solid rgba(52,67,79,.16)}
+.rows div{display:flex;justify-content:space-between;gap:20px;padding:17px 0;border-bottom:1px solid rgba(52,67,79,.16);font-size:17px}
+.rows dt{color:var(--slate)}.rows dd{color:var(--slate2);text-align:right}
+.shop-ph{grid-column:7/13;position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:4/5}
+.shop-ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.cita{position:relative;background:var(--slate) url(https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_105710_8160cc46-6fad-4381-96a3-63ee16deb7ad.png&w=2000&output=webp&q=82) center/cover;color:#fff}
+.cita::before{content:"";position:absolute;inset:0;background:rgba(31,42,51,.34)}
+.cita .g12{position:relative;align-items:center;row-gap:48px}
+.cita .tx{grid-column:1/6}
+.cita .eyebrow,.cita .eyebrow i{color:var(--mist)}
+.cita .h2{color:#fff;margin:22px 0 24px}
+.cita .tx p{color:#E6ECEF;font-size:clamp(17px,1.3vw,20px);max-width:34ch}
+.form{grid-column:7/13;background:#fff;color:var(--ink);border-radius:calc(var(--r) + 6px);padding:clamp(26px,3vw,44px)}
+.form h3{font-size:clamp(26px,2.2vw,34px);font-weight:400;letter-spacing:-.035em;color:var(--slate);margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{height:44px;padding:0 18px;border-radius:99px;display:inline-flex;align-items:center;box-shadow:inset 0 0 0 1px rgba(52,67,79,.22);font-size:15px;font-weight:500;color:var(--slate);cursor:pointer;transition:background .4s,color .4s,box-shadow .4s}
+.chips input:checked+label{background:var(--slate);color:#fff;box-shadow:none}
+.chips input:focus-visible+label{outline:2px solid var(--slate);outline-offset:2px}
+.fl{position:relative;margin-bottom:14px}
+.fl input{width:100%;height:62px;border:0;border-radius:12px;background:var(--paper);padding:24px 18px 8px;font-size:17px;outline:none;transition:box-shadow .3s}
+.fl input:focus{box-shadow:inset 0 0 0 1.5px var(--slate)}
+.fl label{position:absolute;left:18px;top:20px;font-size:17px;color:var(--slate2);pointer-events:none;transform-origin:left;transition:transform .4s var(--ease)}
+.fl input:focus+label,.fl input:not(:placeholder-shown)+label{transform:translateY(-11px) scale(.76)}
+.form .btn{width:100%;justify-content:center;margin-top:10px}
+.fmsg{margin-top:14px;font-size:15px;color:var(--slate2);min-height:22px}
+.ft{background:var(--ink);color:#E6ECEF;padding-top:clamp(70px,8vw,120px);overflow:hidden}
+.ft .g12{row-gap:36px}
+.ft .about{grid-column:1/5}
+.ft .about p{color:#AEBBC4;max-width:30ch;margin-top:16px}
+.ft .logo{color:#fff}
+.ft .col{grid-column:span 2}
+.ft .about+.col{grid-column:7/9}
+.ft h4{font-size:15px;font-weight:500;color:#8E9DA8;margin-bottom:14px}
+.ft .col a{display:block;padding:4px 0;color:#E6ECEF;transition:color .3s}
+.ft .col a:hover{color:#fff}
+.wm{display:inline-block;white-space:nowrap;font-weight:400;letter-spacing:-.06em;line-height:1;color:#fff;margin-top:clamp(60px,8vw,120px);padding-bottom:.14em}
+.wm span{display:inline-block}
+.ft-b{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0 28px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:#8E9DA8}
+.cur{position:fixed;left:0;top:0;z-index:90;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--slate);display:flex;align-items:center;justify-content:center;transition:width .5s var(--ease),height .5s var(--ease),margin .5s var(--ease),background .4s,opacity .3s;mix-blend-mode:normal}
+.cur span{font-size:14px;font-weight:500;color:#fff;opacity:0;transition:opacity .3s}
+.cur{display:none!important}
+.cur.big,.cur.hov{opacity:1}
+.cur.big{width:92px;height:92px;margin:-46px 0 0 -46px;background:rgba(52,67,79,.92)}
+.cur.big span{opacity:1}
+.cur.hov{width:40px;height:40px;margin:-20px 0 0 -20px;background:rgba(52,67,79,.12)}
+.cur.dark{background:#fff}
+@media (hover:none),(pointer:coarse){.cur{display:none}}
+/* banner navidad */
+.xmb{padding-top:calc(84px + clamp(12px,1.6vw,24px))}
+.xmb+.hero{padding-top:clamp(56px,6vw,96px)}
+@media(max-width:700px){.xmb{padding-top:84px}}
+.xmb-in{position:relative;overflow:hidden;isolation:isolate;border-radius:var(--r);background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;padding:clamp(32px,4.6vw,72px);min-height:clamp(420px,36vw,560px)}
+.xmb-in canvas{position:absolute;inset:0;pointer-events:none;z-index:0}
+.xmb-tx,.xmb .snw-gl{position:relative;z-index:1}
+.xmb .eyebrow,.xmb .eyebrow i{color:#fff;text-shadow:0 1px 12px rgba(20,28,34,.4)}
+.xmb h2{font-size:clamp(36px,4.4vw,78px);font-weight:400;letter-spacing:-.045em;line-height:1;margin:20px 0 22px;max-width:21ch;text-shadow:0 2px 24px rgba(20,28,34,.35)}
+.xmb h2 .nw{white-space:nowrap}
+.xmb p{font-size:clamp(17px,1.35vw,21px);color:#fff;max-width:38ch;margin-bottom:30px;text-shadow:0 1px 16px rgba(20,28,34,.45)}
+.snw-gl{width:100%;max-width:560px;justify-self:end;aspect-ratio:400/160;position:relative}
+.snw-gl svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;overflow:visible}
+.snw-n{position:absolute;top:50%;transform:translate(-50%,-50%);text-align:center;line-height:1;color:#fff;text-shadow:0 1px 14px rgba(20,28,34,.35)}
+.snw-n.l{left:20%}.snw-n.r{left:80%}
+.snw-n b{display:block;font-size:clamp(52px,6vw,100px);font-weight:300;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.snw-n span{display:block;font-size:clamp(13px,1.1vw,17px);font-weight:500;line-height:1.25}
+@media(max-width:860px){.xmb-in{grid-template-columns:1fr}.snw-gl{justify-self:center;max-width:440px}}
+.sw-o{display:inline-block;overflow:hidden;vertical-align:top;padding:.1em 0 .22em;margin:-.1em 0 -.22em}
+.sw-i{display:inline-block}
+@media(max-width:1100px){
+.nav{display:none}.burger{display:block}
+.hero-t{grid-column:1/13}
+.hero-side{grid-column:1/13;margin-top:28px;max-width:620px}
+.man .eyebrow{grid-column:1/13;margin-bottom:28px}
+.man-t,.stats{grid-column:1/13}
+.srv-hd .eyebrow{grid-column:1/13;margin-bottom:22px}.srv-hd .h2{grid-column:1/13}
+.ctext{grid-column:1/13;grid-row:1;max-width:620px}
+.c1{grid-column:1/8;grid-row:2}.c2{grid-column:8/13;grid-row:2}
+.shop .tx,.cita .tx{grid-column:1/13}
+.shop-ph,.form{grid-column:1/13}
+.shop-ph{aspect-ratio:3/2}
+.xm .ph{grid-column:1/7}.xm .tx{grid-column:7/13}
+.ft .about{grid-column:1/13}.ft .col,.ft .about+.col{grid-column:span 4}
+}
+@media(max-width:900px){
+.sel-in{height:auto;padding-block:clamp(90px,11vw,180px)}
+.sel-hd .h2,.sel-hd .side{grid-column:1/13}
+.sel-hd .side{align-items:flex-start;text-align:left;margin-top:22px}
+.track{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px;scroll-padding-inline:var(--m)}
+.track::-webkit-scrollbar{display:none}
+.card{flex-basis:72vw;scroll-snap-align:start}
+.card .try{transform:none;height:42px;font-size:14px}
+.scard{height:auto;min-height:0;top:calc(80px + var(--i)*12px)}
+.scard .ph{grid-column:1/13;aspect-ratio:4/3}
+.s3 .ph{aspect-ratio:4/3}
+.scard .tx{grid-column:1/13;padding:22px 6px 10px}
+.scard h3{margin:10px 0 14px}
+.xm .ph,.xm .tx{grid-column:1/13}
+}
+@media(max-width:700px){
+.hero-card img{object-position:66% 40%}
+.hd-in{height:72px}
+.hd .btn{display:none}
+.hero{padding-top:96px}
+.shop-ph{aspect-ratio:4/5}
+.hero-card{height:68vh;min-height:420px}
+.hero-meta .lbl{display:none}
+.c1,.c2,.ctext{grid-column:1/13;grid-row:auto}
+.stats{grid-template-columns:1fr;gap:0}
+.stat{padding:18px 0 22px}
+.ft .col,.ft .about+.col{grid-column:span 6}
+}
+.kicker{font-size:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--slate2);margin-bottom:clamp(18px,2vw,28px)}
+.hero-main{grid-column:1/9}
+.hero-side .hs-lead{font-size:clamp(20px,1.55vw,25px);line-height:1.3;letter-spacing:-.02em;color:var(--slate);margin-bottom:14px}
+.rating{display:inline-flex;align-items:center;gap:12px;margin-top:24px;font-size:15px;color:var(--slate2)}
+.rating b{font-weight:500;color:var(--slate)}
+.stars{color:var(--slate);letter-spacing:.12em;font-size:15px}
+.man-t{font-size:clamp(34px,4.6vw,80px);line-height:1.04;letter-spacing:-.045em}
+.man-b{grid-column:4/10;display:grid;gap:16px;margin-top:clamp(40px,4.5vw,72px)}
+.man-b .btn{margin-top:16px}
+.ctext p.lead{margin:18px 0 0;max-width:34ch}
+.ctext .btn{margin-top:30px}
+.sel-hd .side p+p{margin-top:-12px}
+.card.endc{cursor:default}
+.endc-in{position:relative;aspect-ratio:1;border-radius:var(--r);overflow:hidden;background:var(--slate) url(https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_105710_8160cc46-6fad-4381-96a3-63ee16deb7ad.png&w=2000&output=webp&q=82) center/cover;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:clamp(22px,2vw,32px)}
+.endc-in::before{content:"";position:absolute;inset:0;background:rgba(31,42,51,.36)}
+.endc-in>*{position:relative}
+.endc-in h3{font-size:clamp(26px,2.2vw,36px);font-weight:400;letter-spacing:-.035em;line-height:1.05}
+.endc-in p{font-size:16px;line-height:1.45;color:#E6ECEF}
+.endc-in .btn{align-self:flex-start;height:50px;font-size:15px;white-space:normal;text-align:left;line-height:1.2}
+.adv{background:var(--paper)}
+.adv .g12{row-gap:40px}
+.adv-l{grid-column:1/7;align-self:start;position:sticky;top:120px}
+.adv-t{font-size:clamp(56px,8.6vw,156px);font-weight:400;letter-spacing:-.055em;line-height:.92;color:var(--slate);margin-top:22px}
+.adv-r{grid-column:8/13;display:grid;gap:22px;align-content:start;padding-top:clamp(0px,5vw,80px)}
+.adv-q{font-size:clamp(24px,2.1vw,34px);line-height:1.2;letter-spacing:-.03em;color:var(--slate);border-top:1px solid rgba(52,67,79,.2);padding-top:22px;margin-top:8px}
+.adv-r .btn{justify-self:start;margin-top:6px}
+.scard h3{font-size:clamp(36px,3.7vw,66px);line-height:1}
+.rev-hd{align-items:end;row-gap:28px}
+.rev-hd .eyebrow{grid-column:1/4;align-self:start}
+.rev-t{grid-column:4/10}
+.rev-t .h2{font-size:clamp(34px,3.9vw,66px);line-height:1.02}
+.rev-t .lead{margin-top:20px}
+.score{grid-column:10/13;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.score b{display:block;font-size:clamp(52px,5.4vw,96px);font-weight:400;letter-spacing:-.05em;line-height:.95;color:var(--slate)}
+.score b small{font-size:.32em;letter-spacing:-.01em;color:var(--slate2)}
+.score>span:last-child{color:var(--slate2);font-size:16px}
+.rtrack{display:flex;gap:var(--gut);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--m);padding:0 var(--m) 4px;margin-top:clamp(44px,5vw,72px);scrollbar-width:none;cursor:grab}
+.rtrack::-webkit-scrollbar{display:none}
+.rtrack.drag{cursor:grabbing;scroll-snap-type:none}
+.rtrack.drag *{pointer-events:none;user-select:none}
+.rcard{flex:0 0 clamp(290px,31vw,460px);scroll-snap-align:start;background:var(--paper);border-radius:var(--r);padding:clamp(24px,2.4vw,38px);display:flex;flex-direction:column;gap:22px;min-height:clamp(320px,26vw,400px)}
+.rcard blockquote{flex:1;font-size:clamp(18px,1.3vw,21px);line-height:1.5;color:var(--slate);letter-spacing:-.01em}
+.rcard figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid rgba(52,67,79,.16);padding-top:16px;font-size:15px;color:var(--slate2)}
+.rcard figcaption b{font-weight:500;color:var(--slate);font-size:17px}
+.rev-ft{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:32px}
+.rnav{display:flex;gap:10px}
+.rbtn{width:56px;height:56px;border-radius:50%;border:0;box-shadow:inset 0 0 0 1px rgba(52,67,79,.28);background:#fff;color:var(--slate);cursor:pointer;display:grid;place-items:center;transition:background .4s,color .4s}
+.rbtn:hover{background:var(--slate);color:#fff}
+.rbtn svg{width:18px;height:18px}
+.addr{font-style:normal;display:block;margin:30px 0 34px;color:var(--slate2);font-size:18px;line-height:1.5}
+.addr b{display:block;font-weight:500;color:var(--slate);font-size:clamp(20px,1.6vw,24px);letter-spacing:-.02em}
+.shop .row{display:flex;gap:10px;flex-wrap:wrap}
+.chips label{height:auto;min-height:44px;padding:10px 18px;line-height:1.3}
+.shop .lead+.lead,.cita .tx p+p{margin-top:12px}
+.wa{margin-top:16px;font-size:15px;color:var(--slate2);text-align:center}
+.tabs{max-width:100%}
+@media(max-width:1100px){
+.hero-main{grid-column:1/13}
+.man-b{grid-column:1/13;max-width:640px}
+.adv-l{grid-column:1/13;position:static}.adv-r{grid-column:1/13;padding-top:0;max-width:680px}
+.rev-hd .eyebrow,.rev-t{grid-column:1/13}
+.score{grid-column:1/13;align-items:flex-start;text-align:left}
+}
+@media(max-width:700px){
+.tabs{overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs button{padding:0 14px;flex:none}
+.rcard{flex-basis:84vw}
+.hero-side .row .btn{flex:1 1 auto;justify-content:center}
+.shop .row .btn{flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.ld{display:none}}
+</style>
+</head>
+<body class="no-js">
+<script>document.body.classList.remove('no-js')</script>
+<div class="ld" aria-hidden="true"><span class="ld-logo"><span>veo veo que ves</span></span><span class="ld-n">0</span></div>
+<div class="cur" aria-hidden="true"><span></span></div>
+<header class="hd">
+<div class="hd-in wrap">
+<a class="logo" href="#top" aria-label="Veo Veo Que Ves, inicio"><svg viewBox="0 0 40 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><circle cx="32" cy="8" r="6.3"/><path d="M14.3 7.3c1.7-1.5 3.9-2.2 5.7-2.2s4 .7 5.7 2.2"/></svg>veo veo que ves</a>
+<nav class="nav" aria-label="Principal">
+<a href="#sol">Gafas de sol</a><a href="#servicios">Graduadas</a><a href="#servicios">Lentillas</a><a href="#servicios">Audiología</a><a href="#opiniones">Opiniones</a><a href="#tienda">La tienda</a>
+</nav>
+<div class="hd-r">
+<a class="btn btn-ink mag" href="#cita">Pedir cita</a>
+<button class="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
+</div>
+</div>
+</header>
+<div class="mm" aria-hidden="true">
+<nav><a href="#sol"><span>Gafas de sol</span></a><a href="#servicios"><span>Graduadas y lentillas</span></a><a href="#servicios"><span>Audiología</span></a><a href="#opiniones"><span>Opiniones</span></a><a href="#tienda"><span>La tienda</span></a><a href="#cita"><span>Pedir cita</span></a></nav>
+<p>Óptica y audiología en el Puerto de Sagunto.</p>
+</div>
+<main id="top">
+<section class="xmb wrap" aria-label="Navidad">
+<div class="xmb-in" data-snow data-img="https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_125754_5917f438-615e-4431-a840-dbbf86d6aa13.png&amp;w=2000&amp;output=webp&amp;q=80" data-fx=".5">
+<canvas aria-hidden="true"></canvas>
+<div class="xmb-tx">
+<p class="eyebrow"><i>(24.12)</i> Navidad en Veo Veo</p>
+<h2><span class="nw">Si quieres llegar</span> <span class="nw">a Navidad,</span> <span class="nw">estás a tiempo</span></h2>
+<p>Ven a elegir su regalo con calma. Te ayudamos a encontrar unas gafas que le queden bien de verdad.</p>
+<a class="btn btn-white mag" href="#navidad">Encontrar su regalo <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a>
+</div>
+<div class="snw-gl" aria-hidden="true"><svg viewBox="0 0 400 160"><circle cx="80" cy="80" r="63"/><circle cx="320" cy="80" r="63"/><path d="M143 73c17-15 39-22 57-22s40 7 57 22"/></svg><div class="snw-n l"><b data-days>10</b></div><div class="snw-n r"><span data-days-t>días para<br>Nochebuena</span></div></div>
+</div>
+</section>
+<section class="hero">
+<div class="hero-top g12 wrap">
+<div class="hero-main">
+<p class="kicker hs-f">Óptica y audiología · Puerto de Sagunto</p>
+<h1 class="hero-t"><span class="ln"><span>Veo veo,</span></span><span class="ln"><span>¿qué ves?</span></span></h1>
+</div>
+<div class="hero-side">
+<p class="hs-f hs-lead">Unas gafas pueden cambiar por completo cómo te ves.</p>
+<p class="hs-f">Descubre nuestra selección de monturas y déjate asesorar por quienes saben encontrar las que mejor te sientan.</p>
+<div class="row hs-f"><a class="btn btn-ink mag" href="#sol">Descubrir la colección <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a><a class="btn btn-line mag" href="#cita">Pedir cita</a></div>
+<a class="rating hs-f" href="https://www.google.com/maps/place/VEO+VEO+QUE+VES+OPTICOS+-+AUDI%C3%93LOGOS+-+Puerto+de+Sagunto/@39.6618254,-0.2268971,17z/data=!4m8!3m7!1s0xd6015e33af61afb:0x2cc0573c4845011e!8m2!3d39.6618254!4d-0.2268971!9m1!1b1" target="_blank" rel="noopener"><span class="stars" aria-label="5 estrellas">★★★★★</span><span><b>4,9 en Google</b> · Más de 200 reseñas</span></a>
+</div>
+</div>
+<div class="hero-card">
+<img src="https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_112919_8bfcae82-cc05-47dd-80c1-a27e0e6c9e92.png&w=2200&output=webp&q=82" alt="Mujer con traje gris pizarra y gafas de sol negras ante una pared blanca junto al mar">
+<div class="hero-meta"><span class="lbl">Nueva colección de sol</span><span class="scrollcue">Desliza <b></b></span></div>
+</div>
+</section>
+<div class="mq" aria-hidden="true"><div class="mq-t"><span>Gafas de sol <svg viewBox="0 0 40 16"><circle cx="8" cy="8" r="6.3"/><circle cx="32" cy="8" r="6.3"/><path d="M14.3 7.3c1.7-1.5 3.9-2.2 5.7-2.2s4 .7 5.7 2.2"/></svg> Graduadas <svg viewBox="0 0 40 16"><circle cx="8" cy="8" r="6.3"/><circle cx="32" cy="8" r="6.3"/><path d="M14.3 7.3c1.7-1.5 3.9-2.2 5.7-2.2s4 .7 5.7 2.2"/></svg> Lentillas <svg viewBox="0 0 40 16"><circle cx="8" cy="8" r="6.3"/><circle cx="32" cy="8" r="6.3"/><path d="M14.3 7.3c1.7-1.5 3.9-2.2 5.7-2.2s4 .7 5.7 2.2"/></svg> Audiología <svg viewBox="0 0 40 16"><circle cx="8" cy="8" r="6.3"/><circle cx="32" cy="8" r="6.3"/><path d="M14.3 7.3c1.7-1.5 3.9-2.2 5.7-2.2s4 .7 5.7 2.2"/></svg> Puerto de Sagunto <svg viewBox="0 0 40 16"><circle cx="8" cy="8" r="6.3"/><circle cx="32" cy="8" r="6.3"/><path d="M14.3 7.3c1.7-1.5 3.9-2.2 5.7-2.2s4 .7 5.7 2.2"/></svg></span></div></div>
+<section class="man sec wrap" id="optica">
+<div class="g12">
+<p class="eyebrow"><i>(01)</i> La óptica</p>
+<p class="man-t" data-words>Hay gafas que te gustan. Y hay otras con las que te reconoces.</p>
+<div class="man-b">
+<p class="lead rv">Encontrarlas requiere algo más que probarse monturas.</p>
+<p class="lead rv">Nos fijamos en tus facciones, en tu estilo y en esos pequeños detalles que hacen que unas gafas te sienten especialmente bien.</p>
+<p class="lead rv">Después, nos ocupamos de que sean tan cómodas como bonitas.</p>
+<div class="rv"><a class="btn btn-line mag" href="#tienda">Conoce nuestra óptica <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></div>
+</div>
+</div>
+</section>
+<section class="wrap" aria-label="Campaña">
+<div class="g12 camp">
+<figure class="cfig c1"><a href="#sol" data-cursor="Ver"><div class="ph" data-clip><img src="https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_112923_61adfa05-8737-4702-9f62-9606ca9f42da.png&w=1400&output=webp&q=82" alt="Retrato en blanco y negro de un hombre con gafas de sol rectangulares negras" data-par loading="lazy"></div></a><figcaption><b>Classic Black</b><span>La elegancia del negro.</span></figcaption></figure>
+<div class="ctext">
+<p class="eyebrow"><i>(02)</i> Sun Collection</p>
+<h2 class="h2" data-split style="margin-top:22px">El carácter de una mirada</h2>
+<p class="lead">Siluetas atrevidas, líneas depuradas y clásicos que siempre vuelven.</p>
+<p class="lead">Una selección de gafas de sol para quienes cuidan hasta el último detalle de su estilo.</p>
+<a class="btn btn-line mag" href="#sol">Explorar la colección <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a>
+</div>
+<figure class="cfig c2"><a href="#sol" data-cursor="Ver"><div class="ph" data-clip><img src="https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_112921_fc543b5b-9450-4d24-a7cf-fd2c42a32ceb.png&w=1100&output=webp&q=82" alt="Mujer de perfil con gafas de sol ovaladas y jersey gris azulado sobre fondo del mismo tono" data-par loading="lazy"></div></a><figcaption><b>Soft Metal</b><span>La sutileza de las líneas finas.</span></figcaption></figure>
+</div>
+</section>
+<section class="sel" id="sol">
+<div class="sel-in">
+<div class="sel-hd g12 wrap">
+<h2 class="h2" data-split>Nuestra selección de sol</h2>
+<div class="side">
+<p>Desde las monturas más discretas hasta esas que hacen que todo el mundo te pregunte dónde las has comprado.</p><p>Descubre algunas de nuestras favoritas.</p>
+<div class="tabs" role="tablist"><span class="pill"></span><button class="on" data-f="all" role="tab" aria-selected="true">Todas</button><button data-f="redonda" role="tab" aria-selected="false">Redondas</button><button data-f="cuadrada" role="tab" aria-selected="false">Cuadradas</button><button data-f="oval" role="tab" aria-selected="false">Ovaladas</button></div>
+</div>
+</div>
+<div class="track" id="track"></div>
+<div class="sel-ft wrap"><div class="prog"><i></i></div></div>
+</div>
+</section>
+<section class="adv sec wrap" id="asesoramiento">
+<div class="g12">
+<div class="adv-l">
+<p class="eyebrow"><i>(04)</i> Asesoramiento personal</p>
+<h2 class="adv-t" data-split>¿Me quedan bien?</h2>
+</div>
+<div class="adv-r">
+<p class="lead rv">Es probablemente la pregunta que más escuchamos en nuestra óptica. Y una de las que nos tomamos más en serio.</p>
+<p class="lead rv">El tamaño de la montura, el color, la forma del rostro, cómo se apoya sobre la nariz o cómo enmarca tus ojos. Todo influye.</p>
+<p class="lead rv">Por eso dedicamos tiempo a conocerte, enseñarte diferentes opciones y darte nuestra opinión con total sinceridad.</p>
+<p class="adv-q rv">Incluso cuando nuestra recomendación es que te quedes con las gafas que ya tienes.</p>
+<div class="rv"><a class="btn btn-ink mag" href="#cita">Déjate asesorar <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></div>
+</div>
+</div>
+</section>
+<section class="sec wrap" id="servicios">
+<div class="srv-hd g12">
+<p class="eyebrow"><i>(05)</i> Servicios</p>
+<h2 class="h2" data-split>Tu salud visual y auditiva, en buenas manos</h2>
+</div>
+<div class="stack">
+<article class="scard s1" style="--i:0"><div class="g12">
+<div class="ph"><img src="https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_113028_ae7f6ab5-5bb6-4b02-a219-2ebfb1b34337.png&w=1200&output=webp&q=82" alt="Mujer con gafas graduadas de acetato transparente con luz de tarde sobre una pared de piedra" loading="lazy"></div>
+<div class="tx"><span class="num">01 / Gafas graduadas</span><div><h3>Ver bien. Verte bien</h3><p>Estudiamos tu graduación, tus hábitos y las necesidades de tu día a día para recomendarte las lentes adecuadas y encontrar una montura que te encante llevar.</p><a class="btn btn-ink mag" href="#cita">Reservar revisión visual</a></div></div>
+</div></article>
+<article class="scard s2" style="--i:1"><div class="g12">
+<div class="ph"><img src="https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_112920_d6a1f605-71cd-401e-973c-3b6c3523ced9.png&w=1200&output=webp&q=82" alt="Primer plano del ojo de una mujer con piel natural" loading="lazy"></div>
+<div class="tx"><span class="num">02 / Lentillas</span><div><h3>La libertad de elegir cómo ver</h3><p>Para hacer deporte, salir, viajar o utilizarlas a diario. Te ayudamos a encontrar las lentillas adecuadas para ti y te acompañamos durante la adaptación.</p><a class="btn btn-ink mag" href="#cita">Solicitar una prueba</a></div></div>
+</div></article>
+<article class="scard s3" style="--i:2"><div class="g12">
+<div class="ph"><div class="wave" id="wave"></div></div>
+<div class="tx"><span class="num">03 / Audiología</span><div><h3>Volver a disfrutar de cada conversación</h3><p>Revisamos tu audición, te explicamos los resultados y estudiamos contigo las opciones disponibles. Si necesitas audífonos, nos ocupamos de su adaptación y seguimiento.</p><a class="btn btn-white mag" href="#cita">Reservar revisión auditiva</a></div></div>
+</div></article>
+</div>
+</section>
+<section class="rev sec" id="opiniones">
+<div class="g12 wrap rev-hd">
+<p class="eyebrow"><i>(06)</i> Opiniones</p>
+<div class="rev-t">
+<h2 class="h2" data-split>Hay quienes vienen desde Valencia para que les ayudemos a elegir sus gafas</h2>
+<p class="lead rv">Y quienes llevan años confiándonos las de toda su familia.</p>
+</div>
+<div class="score rv"><span class="stars" aria-label="5 estrellas">★★★★★</span><b>4,9 <small>de 5</small></b><span>Más de 200 opiniones en Google.</span></div>
+</div>
+<div class="rtrack" id="rtrack" data-cursor="Arrastra"><figure class="rcard"><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote>«Era la primera vez que me hacía unas gafas y me ayudaron en todo momento, con mucha paciencia, amabilidad y profesionalidad. Me explicaron cada detalle y me aconsejaron para encontrar las gafas que mejor se adaptaban a mí.»</blockquote><figcaption><b>Rodica Iordan</b><span>Google · Hace un mes</span></figcaption></figure><figure class="rcard"><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote>«Quiero destacar especialmente el gran trabajo de Ángel y Montse, que me atendieron con muchísima profesionalidad, paciencia y cercanía. […] Me asesoraron sin prisas, resolvieron todas mis dudas y el trato fue impecable de principio a fin.»</blockquote><figcaption><b>Rocio</b><span>Google · Hace 5 meses</span></figcaption></figure><figure class="rcard"><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote>«Hace unos meses me cambiaron los cristales de una montura rota a otra que yo llevé y me lo solucionaron en el momento. Hoy he vuelto para que me ajustaran unas gafas nuevas que compré en otra óptica y la atención ha sido igual de rápida, eficiente y con una amabilidad inmejorable.»</blockquote><figcaption><b>Anabel Muñoz</b><span>Google · Hace un mes</span></figcaption></figure><figure class="rcard"><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote>«El trato de todo el personal es excepcional, en especial de Montse: profesional, cercano y con una calidez que te hace sentir en familia desde el minuto uno. Su catálogo de gafas es amplísimo, así que seguro encuentras el modelo perfecto para ti.»</blockquote><figcaption><b>Abel Aladro Frias</b><span>Google · Hace 5 meses</span></figcaption></figure><figure class="rcard"><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote>«De los profesionales que ya no quedan!! A pesar de no ser cliente, me han arreglado mis gafas. Se han tomado el tiempo de escucharme y en un instante reparar mis gafas rotas.»</blockquote><figcaption><b>Carolina Escobar</b><span>Google · Hace 2 meses</span></figcaption></figure></div>
+<div class="wrap rev-ft"><div class="rnav"><button class="rbtn" data-d="-1" aria-label="Opinión anterior"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 9H3M8 4 3 9l5 5"/></svg></button><button class="rbtn" data-d="1" aria-label="Opinión siguiente"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button></div><a class="btn btn-line mag" href="https://www.google.com/maps/place/VEO+VEO+QUE+VES+OPTICOS+-+AUDI%C3%93LOGOS+-+Puerto+de+Sagunto/@39.6618254,-0.2268971,17z/data=!4m8!3m7!1s0xd6015e33af61afb:0x2cc0573c4845011e!8m2!3d39.6618254!4d-0.2268971!9m1!1b1" target="_blank" rel="noopener">Leer todas las opiniones en Google <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></div>
+</section>
+<section class="xm sec" id="navidad">
+<div class="g12 wrap">
+<div class="ph" data-clip><img src="https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_112922_1f0e21ea-11c6-4d59-9ed6-04ead1677736.png&w=1200&output=webp&q=82" alt="Gafas de sol negras junto a un regalo blanco con lazo plateado sobre mármol azul pizarra" data-par loading="lazy"></div>
+<div class="tx">
+<p class="eyebrow"><i>(07)</i> Navidad en Veo Veo</p>
+<h2 class="h2" data-split>Hay regalos que se llevan puestos</h2>
+<p>Y que, cada vez que se miran al espejo, les recuerdan a ti.</p>
+<p>Esta Navidad, descubre nuestra selección de gafas de sol y déjanos ayudarte a encontrar unas que lleven su nombre.</p>
+<a class="btn btn-white mag" href="#cita">Encontrar su regalo <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a>
+</div>
+</div>
+</section>
+<section class="shop sec wrap" id="tienda">
+<div class="g12">
+<div class="tx">
+<p class="eyebrow"><i>(08)</i> Puerto de Sagunto</p>
+<h2 class="h2" data-split>Merece la pena venir</h2>
+<p class="lead">Por las monturas que descubrirás, por las que nunca pensaste que te quedarían tan bien y por la tranquilidad de tener a alguien de confianza al otro lado del mostrador.</p>
+<p class="lead">Te esperamos en Veo Veo Que Ves.</p>
+<address class="addr rv"><b>Avenida 9 de Octubre, 41</b>Puerto de Sagunto, Valencia.</address>
+<div class="row"><a class="btn btn-ink mag" href="https://www.google.com/maps/dir/?api=1&destination=Avinguda+9+d%27Octubre+41+46520+Port+de+Sagunt" target="_blank" rel="noopener">Cómo llegar <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a><a class="btn btn-line mag" href="#cita">Pedir cita</a></div>
+</div>
+<figure class="shop-ph" data-clip><img src="https://wsrv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3IBl5FqlTvYbIY12xGYwSYgX0n5/hf_20261214_112927_d8b76ff4-e279-44c9-a3c2-36ec4ba8f595.png&w=1300&output=webp&q=82" alt="Mujer con gabardina color piedra y gafas de sol caminando por un paseo junto al mar" data-par loading="lazy"></figure>
+</div>
+</section>
+<section class="cita sec" id="cita">
+<div class="g12 wrap">
+<div class="tx">
+<p class="eyebrow"><i>(09)</i> Cita</p>
+<h2 class="h2" data-split>Nos gustaría conocerte</h2>
+<p>Cuéntanos qué necesitas y te llamaremos para encontrar el mejor momento para atenderte.</p>
+</div>
+<form class="form" novalidate>
+<h3>¿En qué podemos ayudarte?</h3>
+<div class="chips">
+<input type="radio" name="m" id="m1" checked><label for="m1">Quiero encontrar unas gafas nuevas.</label>
+<input type="radio" name="m" id="m2"><label for="m2">Quiero revisar mi vista.</label>
+<input type="radio" name="m" id="m3"><label for="m3">Me gustaría probar lentillas.</label>
+<input type="radio" name="m" id="m4"><label for="m4">Quiero revisar mi audición.</label>
+<input type="radio" name="m" id="m5"><label for="m5">Necesito asesoramiento.</label>
+</div>
+<div class="fl"><input id="fn" placeholder=" " autocomplete="name"><label for="fn">Nombre</label></div>
+<div class="fl"><input id="ft" placeholder=" " inputmode="tel" autocomplete="tel"><label for="ft">Teléfono</label></div>
+<button class="btn btn-ink" type="submit">Quiero que me llaméis <svg class="ar" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button>
+<p class="wa">También puedes hablar directamente con nosotros por WhatsApp.</p>
+<p class="fmsg" aria-live="polite"></p>
+</form>
+</div>
+</section>
+</main>
+<footer class="ft">
+<div class="wrap">
+<div class="g12">
+<div class="about"><a class="logo" href="#top"><svg viewBox="0 0 40 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><circle cx="32" cy="8" r="6.3"/><path d="M14.3 7.3c1.7-1.5 3.9-2.2 5.7-2.2s4 .7 5.7 2.2"/></svg>veo veo que ves</a><p>Óptica y audiología en el Puerto de Sagunto.<br>Avenida 9 de Octubre, 41.</p></div>
+<div class="col"><h4>Gafas</h4><a href="#sol">Gafas de sol</a><a href="#servicios">Graduadas</a><a href="#servicios">Lentillas</a></div>
+<div class="col"><h4>Servicios</h4><a href="#servicios">Revisión visual</a><a href="#servicios">Audiología</a><a href="#asesoramiento">Asesoramiento</a></div>
+<div class="col"><h4>Visítanos</h4><a href="#tienda">La tienda</a><a href="#opiniones">Opiniones</a><a href="#cita">Pedir cita</a></div>
+</div>
+<span class="wm" aria-hidden="true">veo veo que ves</span>
+<div class="ft-b"><span>© 2026 Veo Veo Que Ves · Puerto de Sagunto</span><span>Web de muestra preparada por monje.io</span></div>
+</div>
+</footer>
+<script>window.VV_AT={"uma":"19093/original/uma-mulberry-tree-sun-front.jpg","henry":"23796/original/henry-medium-tigerwood-sun-front.jpg","carmen":"23517/original/carmen-medium-ristretto-sun-front.jpg","amal":"23454/original/amal-black-sun-front.jpg","fai":"23712/original/fai-large-country-club-sun-front.jpg","alfred":"20424/original/Alfred-large-tigerwood-sun-front.jpg","pierce":"21638/original/pierce-smoke-sun-front.jpg","neil":"21579/original/neil-bronze-steel-v2-sun-front.jpg","monty":"14413/original/monty-fizz-sun-front.jpg","heather":"21511/original/heather-cortado-sun-front.jpg"};window.VV_IMG=function(p){return 'https://images.aceandtate.com/image/upload/c_pad,w_800,h_800,b_rgb:f0f0f0,q_85,f_auto/:spree/public/spree/products/'+window.VV_AT[p.img]}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+const P=[
+{m:'Uma',c:'Mulberry Tree',f:'oval',img:'uma',s:['#3a2219','#d9a23c','#8b4a1d','#c96a12']},
+{m:'Henry',c:'Tigerwood',f:'redonda',img:'henry',s:['#6b4a2a','#c9c3bc','#d8cfc2']},
+{m:'Carmen',c:'Ristretto',f:'oval',img:'carmen',s:['#a48a7d','#1b1b1b','#d6b04a']},
+{m:'Amal',c:'Black',f:'cuadrada',img:'amal',s:['#111','#c99a5b','#7b3e1c']},
+{m:'Fai',c:'Country Club',f:'cuadrada',img:'fai',s:['#1f3d2b','#a48a7d']},
+{m:'Alfred Large',c:'Tigerwood',f:'cuadrada',img:'alfred',s:['#6b4a2a','#a8b7a0','#111']},
+{m:'Pierce',c:'Smoke',f:'redonda',img:'pierce',s:['#cfd3d4','#3f5a3c','#111']},
+{m:'Neil',c:'Bronze Steel',f:'redonda',img:'neil',s:['#8a7356','#c9a55b','#222']},
+{m:'Monty',c:'Fizz',f:'redonda',img:'monty',s:['#ead6c4','#3a2219']},
+{m:'Heather',c:'Cortado',f:'oval',img:'heather',s:['#8b5a2b','#2a2a3a','#1b1b1b']}
+];
+const FL={oval:'Ovalada',redonda:'Redonda',cuadrada:'Cuadrada'};
+const IMG=window.VV_IMG||function(p){return 'img/g-'+p.img+'.webp'};
+const track=document.getElementById('track');
+track.innerHTML=P.map(p=>`<article class="card" data-f="${p.f}" data-cursor="Probar"><div class="ph"><img src="${IMG(p)}" alt="Gafas de sol ${p.m}, color ${p.c}" loading="lazy"><span class="tag">${FL[p.f]}</span><a class="try" href="#cita">Probar en tienda</a></div><div class="inf"><b>${p.m}</b><span>125 €</span></div><div class="c"><span>${p.c}</span><span class="sw">${p.s.map(c=>`<i style="background:${c}"></i>`).join('')}</span></div></article>`).join('')+`<article class="card endc"><div class="endc-in"><h3>¿Te has fijado en alguna?</h3><p>Ven a probártela. Te ayudaremos a elegir entre tus favoritas y a descubrir otras que quizá no habías considerado.</p><a class="btn btn-white" href="#cita">Pedir cita para probarlas</a></div></article>`;
+const wave=document.getElementById('wave');
+const H=[.35,.5,.7,.9,.6,1,.8,.55,.95,.7,.45,.8,1,.6,.4,.75,.9,.5,.65,.85,.45,.3];
+wave.innerHTML=H.map((h,k)=>`<i style="--h:${h};--k:${k}"></i>`).join('');
+const rt=document.getElementById('rtrack');
+(function(){let down=false,sx=0,sl=0,moved=false;
+rt.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=false;sx=e.clientX;sl=rt.scrollLeft});
+addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;rt.classList.add('drag')}rt.scrollLeft=sl-dx});
+addEventListener('pointerup',()=>{if(!down)return;down=false;rt.classList.remove('drag');if(moved){const c=rt.querySelector('.rcard');const w=c.offsetWidth+parseFloat(getComputedStyle(rt).columnGap||0);rt.scrollTo({left:Math.round(rt.scrollLeft/w)*w,behavior:'smooth'})}});
+document.querySelectorAll('.rbtn').forEach(b=>b.addEventListener('click',()=>{const c=rt.querySelector('.rcard');const w=c.offsetWidth+parseFloat(getComputedStyle(rt).columnGap||0);rt.scrollBy({left:w*(+b.dataset.d),behavior:'smooth'})}));
+})();
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hasG=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const hd=document.querySelector('.hd');
+// header state
+let lastY=0;
+function onScroll(y){
+hd.classList.toggle('sc',y>40);
+const menu=document.body.classList.contains('menu-open');
+if(!menu) hd.classList.toggle('hide',y>lastY+2&&y>500);
+if(y<lastY-2) hd.classList.remove('hide');
+lastY=y;
+}
+// menu
+const burger=document.querySelector('.burger'),mm=document.querySelector('.mm');
+burger.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-open');burger.setAttribute('aria-expanded',o);mm.setAttribute('aria-hidden',!o);});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');burger.setAttribute('aria-expanded',false);}));
+// tabs
+const tabs=document.querySelector('.tabs'),pill=tabs.querySelector('.pill');
+function movePill(b){pill.style.width=b.offsetWidth+'px';pill.style.transform=`translateX(${b.offsetLeft-5}px)`}
+// form
+document.querySelector('.form').addEventListener('submit',e=>{e.preventDefault();e.target.querySelector('.fmsg').textContent='Esto es una web de muestra: el formulario todavía no envía datos.';});
+// footer wordmark fit
+const wm=document.querySelector('.wm');
+function fitWm(){wm.style.fontSize='100px';const cs=getComputedStyle(wm.parentElement);const w=wm.parentElement.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);wm.style.fontSize=(100*w/wm.getBoundingClientRect().width*.995)+'px'}
+// split words
+function splitWords(el){const t=el.textContent.trim().split(/\s+/);el.innerHTML=t.map(w=>`<span class="sw-o"><span class="sw-i">${w}</span></span>`).join(' ');return el.querySelectorAll('.sw-i')}
+function fitAll(){fitWm();movePill(tabs.querySelector('.on'))}
+addEventListener('resize',fitAll);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{fitAll();hasG&&ScrollTrigger.refresh()});
+fitAll();
+if(!hasG||RM){
+document.querySelector('.ld').style.display='none';
+addEventListener('scroll',()=>onScroll(scrollY),{passive:true});
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tabs.querySelectorAll('button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});movePill(b);track.querySelectorAll('.card').forEach(c=>c.style.display=(b.dataset.f==='all'||!c.dataset.f||c.dataset.f===b.dataset.f)?'':'none')});
+document.querySelectorAll('.man-t .w').forEach(w=>w.style.opacity=1);
+return;
+}
+gsap.registerPlugin(ScrollTrigger);
+const isDesk=matchMedia('(min-width:901px)').matches;
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+// smooth scroll
+let lenis=null;
+if(typeof Lenis!=='undefined'){
+lenis=new Lenis({lerp:.095,wheelMultiplier:1});
+lenis.on('scroll',e=>{ScrollTrigger.update();onScroll(e.scroll)});
+gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+}else addEventListener('scroll',()=>onScroll(scrollY),{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const t=id==='#top'?0:document.querySelector(id);if(t===null)return;e.preventDefault();lenis?lenis.scrollTo(t,{offset:id==='#top'?0:-70,duration:1.6}):(t===0?scrollTo(0,0):t.scrollIntoView())}));
+// prepare splits
+const heroLines=document.querySelectorAll('.hero-t .ln>span');
+gsap.set(heroLines,{yPercent:110});
+gsap.set('.hs-f',{autoAlpha:0,y:24});
+const M=()=>parseFloat(getComputedStyle(document.querySelector('.wrap')).paddingLeft)||20;
+const RR=()=>parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--r'))||16;
+const RAD=Math.min(18,Math.max(12,innerWidth*.012));
+gsap.set('.hero-card',{clipPath:`inset(22% ${M()}px 0% ${M()}px round ${RAD}px)`});
+gsap.set('.hero-card img',{scale:1.3});
+gsap.set('.hd-in',{autoAlpha:0,y:-24});
+document.querySelectorAll('[data-split]').forEach(el=>{
+const w=splitWords(el);
+gsap.from(w,{yPercent:115,duration:1.15,ease:'expo.out',stagger:.045,scrollTrigger:{trigger:el,start:'top 86%'}});
+});
+// manifesto words scrub
+const man=document.querySelector('[data-words]');
+man.innerHTML=man.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');
+gsap.to(man.querySelectorAll('.w'),{opacity:1,stagger:.08,ease:'none',scrollTrigger:{trigger:man,start:'top 78%',end:'bottom 42%',scrub:.6}});
+// counter
+document.querySelectorAll('[data-count]').forEach(el=>{const o={v:0};gsap.to(o,{v:+el.dataset.count,duration:2,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'},onUpdate:()=>el.textContent=(el.dataset.pre||'')+Math.round(o.v),onComplete:()=>el.textContent=(el.dataset.pre||'')+el.dataset.count})});
+// generic reveal
+gsap.utils.toArray('.rv').forEach((el,i)=>gsap.from(el,{y:40,autoAlpha:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 90%'}}));
+// clip reveal images
+gsap.utils.toArray('[data-clip]').forEach(el=>{
+const img=el.querySelector('img');
+const tl=gsap.timeline({scrollTrigger:{trigger:el,start:'top 85%'}});
+tl.fromTo(el,{clipPath:`inset(100% 0% 0% 0% round ${RAD}px)`},{clipPath:`inset(0% 0% 0% 0% round ${RAD}px)`,duration:1.4,ease:'expo.inOut'}).from(img,{scale:1.35,duration:1.8,ease:'expo.out'},.15);
+});
+// parallax
+gsap.utils.toArray('[data-par]').forEach(img=>{
+gsap.fromTo(img,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:img.parentElement,start:'top bottom',end:'bottom top',scrub:true}});
+});
+// hero card expand on scroll (created after intro)
+function heroScroll(){
+gsap.fromTo('.hero-card',{clipPath:`inset(0% ${M()}px 0% ${M()}px round ${RAD}px)`},{clipPath:'inset(0% 0px 0% 0px round 0px)',ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:()=>'+='+Math.max(300,document.querySelector('.hero-card').offsetTop-40),scrub:true,invalidateOnRefresh:true}});
+gsap.to('.hero-t',{yPercent:-14,autoAlpha:.15,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'+=480',scrub:true}});
+gsap.fromTo('.hero-card img',{yPercent:0},{yPercent:5,ease:'none',scrollTrigger:{trigger:'.hero-card',start:'top top',end:'bottom top',scrub:true}});
+}
+// marquee with scroll velocity
+const mq=document.querySelector('.mq-t');mq.innerHTML+=mq.innerHTML;
+let mx=0,vel=0,dir=1;
+gsap.ticker.add((t,dt)=>{const half=mq.scrollWidth/2;mx-=(.055+Math.abs(vel)*.0016)*dt*dir;if(mx<=-half)mx+=half;if(mx>0)mx-=half;mq.style.transform=`translate3d(${mx}px,0,0)`;vel*=.92});
+ScrollTrigger.create({trigger:'.mq',start:'top bottom',end:'bottom top',onUpdate:s=>{vel=s.getVelocity()/4;dir=s.direction===1?1:-1}});
+// stacked service cards
+const cards=gsap.utils.toArray('.scard');
+cards.forEach((c,i)=>{if(i===cards.length-1)return;
+gsap.to(c,{scale:.93,ease:'none',scrollTrigger:{trigger:cards[i+1],start:'top bottom',end:'top '+(isDesk?'120px':'90px'),scrub:true}});
+gsap.from(cards[i+1].querySelector('.ph'),{scale:.86,ease:'none',scrollTrigger:{trigger:cards[i+1],start:'top bottom',end:'top 30%',scrub:true}});
+});
+gsap.from(cards[0].querySelector('.ph'),{scale:.86,ease:'none',scrollTrigger:{trigger:cards[0],start:'top bottom',end:'top 30%',scrub:true}});
+// footer wordmark letters
+const wmT=wm.textContent;wm.innerHTML=wmT.split('').map(ch=>`<span>${ch===' '?'&nbsp;':ch}</span>`).join('');fitWm();
+gsap.from(wm.querySelectorAll('span'),{yPercent:100,autoAlpha:0,duration:1.2,ease:'expo.out',stagger:.035,scrollTrigger:{trigger:wm,start:'top 95%'}});
+// horizontal selection (desktop)
+let selST=null;
+function buildSel(){
+if(selST){selST.kill();selST=null;gsap.set(track,{x:0})}
+if(!isDesk){track.addEventListener('scroll',()=>{const p=track.scrollLeft/(track.scrollWidth-track.clientWidth||1);gsap.set('.prog i',{scaleX:p})},{passive:true});return}
+const dist=()=>Math.max(0,track.scrollWidth-innerWidth);
+selST=ScrollTrigger.create({trigger:'.sel',start:'top top',end:()=>'+='+(dist()+innerHeight*.25),pin:true,scrub:true,invalidateOnRefresh:true,
+animation:gsap.timeline().to(track,{x:()=>-dist(),ease:'none'}).to('.prog i',{scaleX:1,ease:'none'},0)});
+}
+buildSel();
+gsap.from('.rcard',{y:60,autoAlpha:0,duration:1.1,ease:'expo.out',stagger:.08,scrollTrigger:{trigger:'#rtrack',start:'top 85%'}});
+gsap.from('.card',{y:60,autoAlpha:0,duration:1.1,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:'.track',start:'top 85%'}});
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.classList.contains('on'))return;
+tabs.querySelectorAll('button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});movePill(b);
+const all=[...track.querySelectorAll('.card')];
+gsap.to(all,{autoAlpha:0,y:24,duration:.3,stagger:.02,ease:'power2.in',onComplete:()=>{
+all.forEach(c=>c.style.display=(b.dataset.f==='all'||!c.dataset.f||c.dataset.f===b.dataset.f)?'':'none');
+if(!isDesk)track.scrollLeft=0;
+ScrollTrigger.refresh();
+gsap.to(all.filter(c=>c.style.display!=='none'),{autoAlpha:1,y:0,duration:.9,stagger:.06,ease:'expo.out'});
+}});
+});
+// cursor + magnetic
+if(fine){
+const cur=document.querySelector('.cur'),lab=cur.querySelector('span');
+const xTo=gsap.quickTo(cur,'x',{duration:.45,ease:'power3'}),yTo=gsap.quickTo(cur,'y',{duration:.45,ease:'power3'});
+addEventListener('mousemove',e=>{xTo(e.clientX);yTo(e.clientY)});
+document.querySelectorAll('[data-cursor]').forEach(el=>{el.addEventListener('mouseenter',()=>{lab.textContent=el.dataset.cursor;cur.classList.add('big')});el.addEventListener('mouseleave',()=>cur.classList.remove('big'))});
+document.querySelectorAll('a:not([data-cursor]),button,label').forEach(el=>{el.addEventListener('mouseenter',()=>cur.classList.add('hov'));el.addEventListener('mouseleave',()=>cur.classList.remove('hov'))});
+document.querySelectorAll('.mag').forEach(el=>{
+const xm=gsap.quickTo(el,'x',{duration:.6,ease:'elastic.out(1,.4)'}),ym=gsap.quickTo(el,'y',{duration:.6,ease:'elastic.out(1,.4)'});
+el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect();xm((e.clientX-r.left-r.width/2)*.25);ym((e.clientY-r.top-r.height/2)*.35)});
+el.addEventListener('mouseleave',()=>{xm(0);ym(0)});
+});
+}else document.querySelector('.cur').remove();
+// intro
+const ld=document.querySelector('.ld'),ldn=ld.querySelector('.ld-n');
+lenis&&lenis.stop();
+const cnt={v:0};
+const intro=gsap.timeline({defaults:{ease:'expo.out'}});
+intro.fromTo('.ld-logo>span',{yPercent:110},{yPercent:0,duration:.9})
+.to(cnt,{v:100,duration:1.1,ease:'power2.inOut',onUpdate:()=>ldn.textContent=Math.round(cnt.v)},0)
+.to(ld,{yPercent:-100,duration:1.1,ease:'expo.inOut'},1.15)
+.to(heroLines,{yPercent:0,duration:1.3,stagger:.1},1.6)
+.to('.hero-card',{clipPath:`inset(0% ${M()}px 0% ${M()}px round ${RAD}px)`,duration:1.6,ease:'expo.inOut'},1.45)
+.to('.hero-card img',{scale:1,duration:2.2},1.45)
+.to('.hd-in',{autoAlpha:1,y:0,duration:1.1},1.9)
+.to('.hs-f',{autoAlpha:1,y:0,duration:1.1,stagger:.1},1.9)
+.add(()=>{ld.style.display='none';lenis&&lenis.start();gsap.set('.hd-in',{clearProps:'all'});heroScroll();ScrollTrigger.refresh()});
+})();
+// banner navidad: fondo desenfocado y nieve; a través de las gafas, todo nítido
+(function(){
+document.querySelectorAll('[data-snow]').forEach(function(root){
+var cv=root.querySelector('canvas'),ctx=cv.getContext('2d'),svg=root.querySelector('.snw-gl svg');
+var n=root.querySelector('[data-days]'),t=root.querySelector('[data-days-t]');
+var now=new Date(),d=new Date(now.getFullYear(),11,24),days=Math.round((d-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+if(days<0){root.remove();return}
+if(n){if(days===0){n.textContent='Hoy';t&&(t.innerHTML='es<br>Nochebuena')}else{n.textContent=days;t&&(t.innerHTML=(days===1?'día':'días')+' para<br>Nochebuena')}}
+var dpr=Math.min(2,window.devicePixelRatio||1),W=0,H=0,F=[],L=[],run=false,raf=0,img=null,blur=null,fit=null;
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var src=root.getAttribute('data-img');
+if(src){img=new Image();img.decoding='async';img.onload=function(){prep();draw()};img.src=src}
+function cover(){var iw=img.naturalWidth,ih=img.naturalHeight,s=Math.max(W/iw,H/ih),fx=parseFloat(root.getAttribute('data-fx')||'.5');
+return{w:iw*s,h:ih*s,x:(W-iw*s)*fx,y:(H-ih*s)/2}}
+function prep(){if(!img||!img.naturalWidth||!W)return;fit=cover();
+blur=document.createElement('canvas');blur.width=Math.ceil(W*dpr);blur.height=Math.ceil(H*dpr);var b=blur.getContext('2d');
+b.setTransform(dpr,0,0,dpr,0,0);b.filter='blur('+Math.round(Math.max(8,W/90))+'px) saturate(1.05)';
+b.drawImage(img,fit.x-20,fit.y-20,fit.w+40,fit.h+40);b.filter='none';
+var g=b.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(20,28,34,.42)');g.addColorStop(.55,'rgba(20,28,34,.12)');g.addColorStop(1,'rgba(20,28,34,0)');
+b.fillStyle=g;b.fillRect(0,0,W,H)}
+function mk(y0){var big=Math.random()<.3,r=big?5+Math.random()*9:1.2+Math.random()*2.8;
+return{x:Math.random()*W,y:y0==null?Math.random()*H:y0,r:r,big:big,vy:.25+r*.09+Math.random()*.35,a:.35+Math.random()*.55,
+sw:6+Math.random()*18,ph:Math.random()*6.28,fs:.004+Math.random()*.01,rot:Math.random()*6.28,vr:(Math.random()-.5)*.012}}
+function size(){var b=root.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';
+var want=Math.round(W*H/4200);while(F.length<want)F.push(mk());F.length=want;lens();prep()}
+function lens(){L=[];if(!svg)return;var b=root.getBoundingClientRect();
+svg.querySelectorAll('circle').forEach(function(c){var r=c.getBoundingClientRect();L.push({x:r.left-b.left+r.width/2,y:r.top-b.top+r.height/2,r:r.width/2-2})})}
+function flake(f,k){ctx.save();ctx.translate(f.x+Math.sin(f.ph)*f.sw,f.y);ctx.rotate(f.rot);ctx.globalAlpha=Math.min(1,f.a*k);
+if(!f.big){ctx.beginPath();ctx.arc(0,0,f.r,0,6.283);ctx.fill()}
+else{ctx.lineWidth=Math.max(1,f.r*.16);ctx.beginPath();for(var i=0;i<6;i++){ctx.rotate(1.0472);ctx.moveTo(0,0);ctx.lineTo(0,-f.r);
+ctx.moveTo(0,-f.r*.55);ctx.lineTo(f.r*.28,-f.r*.78);ctx.moveTo(0,-f.r*.55);ctx.lineTo(-f.r*.28,-f.r*.78)}ctx.stroke()}
+ctx.restore()}
+function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+if(blur)ctx.drawImage(blur,0,0,W,H);
+ctx.fillStyle=ctx.strokeStyle='#fff';ctx.lineCap='round';
+ctx.save();ctx.filter='blur(2.2px)';for(var i=0;i<F.length;i++)flake(F[i],.6);ctx.restore();
+L.forEach(function(l){ctx.save();ctx.beginPath();ctx.arc(l.x,l.y,l.r,0,6.283);ctx.clip();
+ctx.translate(l.x,l.y);ctx.scale(1.35,1.35);ctx.translate(-l.x,-l.y);
+if(img&&fit)ctx.drawImage(img,fit.x,fit.y,fit.w,fit.h);else{ctx.fillStyle='rgba(203,213,220,.12)';ctx.fillRect(0,0,W,H)}
+ctx.fillStyle='#fff';for(var i=0;i<F.length;i++)flake(F[i],1.4);
+ctx.restore();
+ctx.save();ctx.beginPath();ctx.arc(l.x,l.y,l.r*.8,3.55,4.55);ctx.strokeStyle='rgba(255,255,255,.45)';ctx.lineWidth=3;ctx.lineCap='round';ctx.stroke();ctx.restore()})}
+function step(){lens();for(var i=0;i<F.length;i++){var f=F[i];f.y+=f.vy;f.ph+=f.fs;f.rot+=f.vr;if(f.y>H+14){F[i]=mk(-14)}}draw();if(run)raf=requestAnimationFrame(step)}
+size();draw();
+addEventListener('resize',function(){size();draw()});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){lens();draw()});
+if(RM)return;
+new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!run){run=true;step()}else if(!e.isIntersecting){run=false;cancelAnimationFrame(raf)}})}).observe(root);
+});
+})();
+</script>
+</body>
+</html>
