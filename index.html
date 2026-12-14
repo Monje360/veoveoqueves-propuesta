@@ -211,6 +211,18 @@ p{text-wrap:pretty}
 .pw-head{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line2)}
 .pw-head i{width:10px;height:10px;border-radius:50%;background:rgba(245,244,242,.18)}
 .pw-head span{margin-left:12px;font-size:12px;color:var(--sage);background:rgba(255,255,255,.05);border-radius:8px;padding:4px 12px;flex:1;max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pw-real{display:block;text-decoration:none;color:inherit;transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.pw-real:hover{transform:translateY(-4px);border-color:rgba(199,255,46,.45)}
+.pw-head em{margin-left:auto;font-style:normal;font-size:12.5px;color:var(--lime);white-space:nowrap}
+.pw-shots{position:relative;aspect-ratio:16/10;background:#F0F0F0;overflow:hidden}
+.pw-shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}
+.pw-shots img.on{opacity:1}
+.pw-dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px;z-index:2}
+.pw-dots i{width:6px;height:6px;border-radius:3px;background:rgba(31,42,51,.28);transition:width .4s,background .4s}
+.pw-dots i.on{width:18px;background:#1F2A33}
+.pw-lnk{color:var(--lime);text-decoration:none;white-space:nowrap}
+.pw-lnk:hover{text-decoration:underline}
+
 .site{background:#F6F2EB;color:#1E2430;font-family:var(--f);padding:22px 24px 26px}
 .site-n{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px;color:#5A6170}
 .site-n b{font-size:15px;color:#1E2430;font-weight:600;letter-spacing:-.02em}
@@ -411,7 +423,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section id="video" class="vid">
   <div class="wrap">
     <span class="label">monje.io</span>
-    <h2>Quiénes somos, <em>en&nbsp;36&nbsp;segundos.</em></h2>
+    <h2>Quiénes somos, <em>en&nbsp;36&nbsp;segundos</em></h2>
     <div class="vframe rv"><img src="video/monje-io-poster.webp" alt="Vídeo de monje.io"><span class="play"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5v14l11-7z" fill="#0B170C"/></svg></span></div>
   </div>
 </section>
@@ -420,7 +432,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section id="visto">
   <div class="wrap">
     <span class="label">01 · Lo que hemos visto</span>
-    <h2>Lo más difícil ya lo tenéis: <em>clientes&nbsp;contentos.</em></h2>
+    <h2>Lo más difícil ya lo tenéis: <em>clientes&nbsp;contentos</em></h2>
     <p class="intro">Os hemos buscado como lo haría alguien del Puerto que necesita gafas o un audífono. <b>En la calle os va bien. En internet, casi no&nbsp;aparecéis.</b></p>
     <div class="start">
       <div class="card rv">
@@ -435,7 +447,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <div class="card lit keep rv">
         <span class="k">Lo que ya tenéis</span>
         <span class="big">+200</span>
-        <h3>reseñas en Google, <em>y muy buenas.</em></h3>
+        <h3>reseñas en Google, <em>y muy buenas</em></h3>
         <p>Eso no se compra ni se improvisa: son años atendiendo bien. Y es justo lo que mira alguien antes de elegir una óptica nueva.</p>
         <div class="eb"><span>Más de 200 reseñas</span><span>Muy buena valoración</span><span>Vista y audición</span><span>Puerto de Sagunto</span></div>
         <p>Hoy ese prestigio solo lo ve quien ya os conoce. Nuestro trabajo es que lo vea también quien todavía no sabe que&nbsp;existís.</p>
@@ -448,7 +460,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section id="busquedas">
   <div class="wrap">
     <span class="label">02 · Dónde salís y dónde no</span>
-    <h2>Cuatro búsquedas, <em>y en ninguna salís&nbsp;bien.</em></h2>
+    <h2>Cuatro búsquedas, <em>y en ninguna salís&nbsp;bien</em></h2>
     <p class="intro">Son las búsquedas que hace cualquiera antes de ir a una óptica. Las hicimos en diciembre de 2026, <b>como un cliente que todavía no os&nbsp;conoce.</b></p>
     <div class="tests">
       <div class="test rv"><span class="w">Google</span><div class="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>comprar gafas en Sagunto</div><div class="r"><i>×</i><div><b>No aparecéis</b><span>Ni en los resultados ni en el mapa.</span></div></div></div>
@@ -474,7 +486,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       </div>
       <div class="card bars rv" id="bars">
         <span class="k">Reseñas en Google</span>
-        <h3>Recomiendan a quien tiene menos reseñas que vosotros.</h3>
+        <h3>Recomiendan a quien tiene menos reseñas que vosotros</h3>
         <div class="bar"><div class="nm">Comenge Ópticos<small>5,0 · sale en la IA</small></div><div class="tr"><i data-w="100"></i></div><span class="v">+370</span></div>
         <div class="bar"><div class="nm">Gafas.es Dels Horts<small>4,8 · sale en la IA</small></div><div class="tr"><i data-w="65"></i></div><span class="v">242</span></div>
         <div class="bar me"><div class="nm">Veo Veo Que Ves<small>no sale</small></div><div class="tr"><i data-w="55"></i></div><span class="v">+200</span></div>
@@ -488,13 +500,13 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     <div class="nec">
       <div class="card nec-c rv">
         <span class="nec-k">Hoy · Quien pasa por la puerta</span>
-        <h3>Os ve, entra y repite.</h3>
+        <h3>Os ve, entra y repite</h3>
         <p>De aquí sale casi todo vuestro cliente: vecinos, gente que pasa a diario y quien viene recomendado. Funciona, pero tiene un límite: la gente que pasa por vuestra calle.</p>
         <div class="ppl on" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       </div>
       <div class="card nec-c lit rv">
         <span class="nec-k">Lo que se escapa · Quien busca en el móvil</span>
-        <h3>Busca, ve a otras y va&nbsp;a&nbsp;ellas.</h3>
+        <h3>Busca, ve a otras y va&nbsp;a&nbsp;ellas</h3>
         <p>Quien se acaba de mudar, quien vive en Sagunto ciudad, quien necesita un audífono y compara antes. Escribe «óptica» en Google, le salen las primeras y elige entre esas. Por eso otras ópticas tienen más visitas: salen antes.</p>
         <div class="ppl" aria-hidden="true"><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i></div>
       </div>
@@ -503,7 +515,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     <div class="card calc rv">
       <div>
         <span class="k">¿Cuánto supone?</span>
-        <h3>Haced la cuenta con vuestras&nbsp;cifras.</h3>
+        <h3>Haced la cuenta con vuestras&nbsp;cifras</h3>
         <p class="s">Pocos clientes nuevos al mes que lleguen por internet ya cambian el año. Cambiad los números y lo veis.</p>
         <label class="inp">Clientes nuevos al mes desde internet<span class="in"><input type="number" id="c-n" value="8" min="0" max="999" inputmode="numeric"><em>al mes</em></span></label>
         <label class="inp">Gasto medio por cliente<span class="in"><input type="number" id="c-t" value="200" min="0" max="99999" inputmode="numeric"><em>€</em></span></label>
@@ -523,12 +535,12 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section id="redes">
   <div class="wrap">
     <span class="label">03 · La imagen en redes</span>
-    <h2>Antes de entrar, <em>os miran en&nbsp;Instagram.</em></h2>
+    <h2>Antes de entrar, <em>os miran en&nbsp;Instagram</em></h2>
     <p class="intro">Mucha gente mira las redes de una tienda antes de ir por primera vez. Si lo que ve parece barato o hecho deprisa, piensa lo mismo del sitio. <b>Hoy vuestras redes hacen el efecto contrario al que&nbsp;buscáis.</b></p>
     <div class="vs">
       <div class="card rv">
         <span class="k">Lo que transmiten hoy</span>
-        <h3>Una tienda más.</h3>
+        <h3>Una tienda más</h3>
         <ul class="xl no">
           <li>Publicaciones sueltas<span>Sin frecuencia ni una línea que se reconozca.</span></li>
           <li>Diseños que parecen de IA<span>Se nota, y resta confianza.</span></li>
@@ -538,7 +550,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       </div>
       <div class="card lit rv">
         <span class="k">Lo que deberían transmitir</span>
-        <h3>Vuestra óptica de&nbsp;confianza.</h3>
+        <h3>Vuestra óptica de&nbsp;confianza</h3>
         <ul class="xl si">
           <li>Profesionales de la vista y del oído<span>Ópticos y audiólogos que saben lo que hacen.</span></li>
           <li>Un equipo con cara y nombre<span>Las personas que atienden, en fotos reales.</span></li>
@@ -627,14 +639,14 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section id="incluye">
   <div class="wrap">
     <span class="label">05 · Qué haríamos</span>
-    <h2>Cuatro frentes para que <em>os encuentren y os&nbsp;elijan.</em></h2>
+    <h2>Cuatro frentes para que <em>os encuentren y os&nbsp;elijan</em></h2>
     <p class="intro">Web nueva, Google, cambio de imagen y redes. Todo con un mismo objetivo: <b>más personas que os encuentran, más citas y más ventas.</b></p>
 
     <div class="blocks">
       <div class="card blk rv">
         <div>
           <div class="num"><i>01</i>Web nueva</div>
-          <h3>Una web que <em>trabaje por vosotros.</em></h3>
+          <h3>Una web que <em>trabaje por vosotros</em></h3>
           <p class="lead">Clara, rápida y pensada para el móvil. Con vuestros servicios de vista y de audición, las reseñas a la vista y un botón para pedir cita o escribir por WhatsApp.</p>
           <ul class="ticks">
             <li>Cita online y WhatsApp <span>· a un toque desde el móvil</span></li>
@@ -644,30 +656,28 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
           </ul>
         </div>
         <div class="vis">
-          <div class="pw">
-            <div class="pw-head"><i></i><i></i><i></i><span>veoveoqueves.es</span></div>
-            <div class="site">
-              <div class="site-n"><b>Veo Veo Que Ves<small>Ópticos · Audiólogos</small></b><span>Pedir cita</span></div>
-              <h4>Tu óptica y tu centro auditivo en el Puerto de Sagunto.</h4>
-              <p>Revisión de la vista, gafas, lentillas y audífonos, con el trato de siempre.</p>
-              <div class="bt"><span>Pedir cita</span><span>Cómo llegar</span></div>
-              <div class="rt"><b>★</b>Más de 200 reseñas en Google</div>
-              <ul>
-                <li><b>Revisión de la vista</b>Graduación y salud visual</li>
-                <li><b>Gafas y monturas</b>Graduadas y de sol</li>
-                <li><b>Lentillas</b>Adaptación y seguimiento</li>
-                <li><b>Audición</b>Revisión y audífonos</li>
-              </ul>
+          <a class="pw pw-real" href="https://veoveoqueves-web.vercel.app" target="_blank" rel="noopener" aria-label="Abrir la web de muestra de Veo Veo Que Ves">
+            <div class="pw-head"><i></i><i></i><i></i><span>veoveoqueves.es</span><em>Abrir ↗</em></div>
+            <div class="pw-shots" data-shots>
+              <img src="img/web/w1.webp" alt="Web de muestra: Portada con el banner de Navidad" width="960" height="600" class="on">
+              <img src="img/web/w2.webp" alt="Web de muestra: Portada: Veo veo, ¿qué ves?" width="960" height="600" loading="lazy">
+              <img src="img/web/w3.webp" alt="Web de muestra: Colección de sol" width="960" height="600" loading="lazy">
+              <img src="img/web/w4.webp" alt="Web de muestra: Selección de gafas de sol con precios" width="960" height="600" loading="lazy">
+              <img src="img/web/w5.webp" alt="Web de muestra: Servicios de vista y audición" width="960" height="600" loading="lazy">
+              <img src="img/web/w6.webp" alt="Web de muestra: Opiniones de clientes" width="960" height="600" loading="lazy">
+              <img src="img/web/w7.webp" alt="Web de muestra: Regalos de Navidad" width="960" height="600" loading="lazy">
+              <img src="img/web/w8.webp" alt="Web de muestra: Formulario para pedir cita" width="960" height="600" loading="lazy">
+              <div class="pw-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
             </div>
-          </div>
-          <p class="cap">Boceto de portada. El diseño final sale del cambio de imagen.</p>
+          </a>
+          <p class="cap">Es la web de muestra que hemos preparado para vosotros, ya con la campaña de Navidad. <a class="pw-lnk" href="https://veoveoqueves-web.vercel.app" target="_blank" rel="noopener">Abridla y probadla también en el móvil →</a></p>
         </div>
       </div>
 
       <div class="card blk rev rv">
         <div>
           <div class="num"><i>02</i>Google y buscadores con IA</div>
-          <h3>Salir cuando <em>os buscan.</em></h3>
+          <h3>Salir cuando <em>os buscan</em></h3>
           <p class="lead">Ponemos en orden vuestra ficha de Google, la web y vuestros datos en internet para que Google y la IA os entiendan y os recomienden. Y seguimos sumando reseñas, que en lo local es lo que más pesa.</p>
           <ul class="ticks">
             <li>Ficha de Google completa <span>· fotos, servicios, horario y novedades</span></li>
@@ -691,7 +701,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <div class="card blk rv">
         <div>
           <div class="num"><i>03</i>Imagen y redes</div>
-          <h3>Una imagen a la altura <em>del trato.</em></h3>
+          <h3>Una imagen a la altura <em>del trato</em></h3>
           <p class="lead">Cambio de imagen: logo, colores, tipografía y estilo de foto. Y con eso, Instagram con un ritmo fijo y contenido propio: el equipo, la tienda, consejos de vista y oído y lo que dicen los clientes.</p>
           <ul class="ticks">
             <li>Cambio de imagen completo</li>
@@ -723,7 +733,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <div class="card blk rev rv">
         <div>
           <div class="num"><i>04</i>Grabación en tienda</div>
-          <h3>Fotos y vídeo de verdad, <em>en vuestra óptica.</em></h3>
+          <h3>Fotos y vídeo de verdad, <em>en vuestra óptica</em></h3>
           <p class="lead">Sesiones de foto y vídeo en la tienda para la web, las redes y la ficha de Google. Se acabaron las imágenes de banco y las hechas con IA. El número de sesiones depende de la tarifa que elijáis.</p>
           <ul class="ticks">
             <li>Guion y planificación previos</li>
@@ -753,7 +763,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section id="plan">
   <div class="wrap">
     <span class="label">06 · El plan</span>
-    <h2>Los primeros 90 días, <em>con tres puntos de&nbsp;decisión.</em></h2>
+    <h2>Los primeros 90 días, <em>con tres puntos de&nbsp;decisión</em></h2>
     <p class="intro">Empezamos con una semana de arranque para conocer la tienda, el equipo y lo que queréis contar. Con eso fijamos las prioridades antes de producir&nbsp;nada.</p>
     <div class="phases">
       <div class="card ph3 rv"><span class="k">Arranque</span><h3>Conocer</h3>
@@ -782,7 +792,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <section class="end" id="planes">
   <div class="wrap">
     <span class="label">Tarifas</span>
-    <h2>Vosotros elegís <em>hasta dónde&nbsp;llegar.</em></h2>
+    <h2>Vosotros elegís <em>hasta dónde&nbsp;llegar</em></h2>
     <p class="intro">Tres tarifas, de la base al crecimiento completo. Todo lo de esta propuesta encaja en ellas: lo vemos juntos en la reunión.</p>
     <div class="btns">
       <a class="wa" href="https://monje-planes.vercel.app" target="_blank" rel="noopener">Ver tarifas →</a>
@@ -880,6 +890,16 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!run){run=true;step()}else if(!e.isIntersecting){run=false;cancelAnimationFrame(raf)}})}).observe(root);
   });
 })();
+</script>
+<script>
+(function(){document.querySelectorAll('[data-shots]').forEach(function(box){
+  var im=box.querySelectorAll('img'),dt=box.querySelectorAll('.pw-dots i'),k=0,t=null,hov=false,vis=false;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  function go(){if(hov||!vis)return;im[k].classList.remove('on');dt[k].classList.remove('on');k=(k+1)%im.length;
+    im[k].classList.add('on');dt[k].classList.add('on')}
+  var a=box.closest('a');a.addEventListener('mouseenter',function(){hov=true});a.addEventListener('mouseleave',function(){hov=false});
+  new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis){im.forEach(function(x){x.loading='eager'});if(!t)t=setInterval(go,3200)}else{clearInterval(t);t=null}}).observe(box);
+})})();
 </script>
 </body>
 </html>
