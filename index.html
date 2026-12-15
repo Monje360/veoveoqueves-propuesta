@@ -94,7 +94,7 @@ p{text-wrap:pretty}
 .vid{text-align:center}
 .vid h2{margin:0 auto}
 .vframe{max-width:860px;margin:40px auto 0;border-radius:28px;overflow:hidden;border:1.5px solid rgba(199,255,46,.35);background:#0B170C;box-shadow:0 50px 120px -60px rgba(199,255,46,.35);position:relative}
-.vframe img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.vframe img,.vframe video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#0B170C}
 .vframe .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--lime);display:grid;place-items:center}
 
 /* 01 lo que hemos visto */
@@ -436,7 +436,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   <div class="wrap">
     <span class="label">monje.io</span>
     <h2>Quiénes somos, <em>en&nbsp;36&nbsp;segundos</em></h2>
-    <div class="vframe rv"><img src="video/monje-io-poster.webp" alt="Vídeo de monje.io"><span class="play"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5v14l11-7z" fill="#0B170C"/></svg></span></div>
+    <div class="vframe rv"><video controls playsinline preload="metadata" poster="video/monje-io-poster.webp" width="960" height="720"><source src="https://gsbrokers-propuesta.vercel.app/video/monje-io.mp4" type="video/mp4"></video></div>
   </div>
 </section>
 
